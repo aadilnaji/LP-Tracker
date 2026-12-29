@@ -23,6 +23,39 @@ Internal antennas and a rechargeable pouch cell.
 
 ![Exploded view](gallery/tracker-c-int/exploded-labelled.png)
 
+## Features
+
+What the hardware supports. No firmware is included yet.
+
+- LTE-M and NB-IoT with a nano SIM, and GPS positioning
+- LTE and GNSS antennas inside the case
+- Wakes on motion, or when vehicle power is connected or cut
+- 8 MB of storage for positions when there is no signal
+- 800 mAh backup battery
+- Low-voltage cutoff to protect the vehicle battery
+- Surge and reverse-polarity protection
+- About 5 µA sleep current (calculated)
+
+## Battery life
+
+With the vehicle disconnected:
+
+| Use | Lasts about |
+|---|---|
+| 1 report a day | 16 months |
+| 4 reports a day | 6 months |
+| 1 report every 5 minutes | 10 days |
+
+Calculated for 25 °C and good signal, not measured. Poor signal, heat or frequent motion can halve these or worse.
+
+## Limits
+
+- Not built or tested yet.
+- Needs LTE-M or NB-IoT coverage. There is no 2G, 3G or ordinary 4G fallback.
+- Needs an external fuse in the 12 V wire.
+- The battery does not charge until firmware enables it.
+- The case is designed for IP67 but has not been tested.
+
 ## PCB layers
 
 Copper layers are seen from the top.

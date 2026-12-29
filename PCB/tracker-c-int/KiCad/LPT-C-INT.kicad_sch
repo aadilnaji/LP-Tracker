@@ -8629,6 +8629,18 @@
 		)
 		(uuid "0c5997c1-7adf-4099-9c99-1a58cabece73")
 	)
+	(text "- Sleep current from the pack: about 5 uA typical, 20 uA limit.\n- Modem PSM 2.7 uA + U3 0.8 uA + U11 0.6 uA + leakage = 5 uA.\n- Firmware: request PSM, U10 in deep power-down, GNSS_EN low.\n- Vehicle drain when parked: 450 uA with buck on, 45 uA off.\n- With the buck off (BUCK_DIS high), the pack runs the tracker.\n- Calculated: measure on the first boards."
+		(exclude_from_sim no)
+		(at 163.19 185.42 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 51 51 51 1)
+			)
+			(justify left top)
+		)
+		(uuid "2c396969-6147-4e79-a531-853269c27a5c")
+	)
 	(text "- ON = 9.0 V (D7) + 2 x 1.263 V (U2 EN) + 0.2 V (D2) = 11.7 V at the vehicle battery. 2 = (R1 + R2) / R2.\n- OFF = 9.0 V + 2 x 0.913 V + 0.35 V = 11.2 V. Worst case: OFF 10.4 to 12.0 V, ON up to 12.5 V.\n- Firmware makes the exact 11.2 V cutoff (BUCK_DIS high = off) and must ignore cranking dips.\n- D7 runs at 1.263 V / 100k = 13 uA: use a type specified at 50 uA. A 5 mA zener shifts the cutoff.\n- R5 keeps the buck on while the modem is blank or in reset."
 		(exclude_from_sim no)
 		(at 136.52 73.66 0)
