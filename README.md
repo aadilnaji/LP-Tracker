@@ -2,7 +2,7 @@
 
 Compact, low-power LTE and GNSS vehicle tracker for motorcycles and cars, based on the Nordic nRF9151.
 
-![LP-Tracker C-INT](gallery/tracker-c-int/open.png)
+![LP-Tracker C-INT](gallery/tracker-c-int/scene-coin-top-dark.png")
 
 ## C-INT
 
