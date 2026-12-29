@@ -1,0 +1,130 @@
+(footprint "Ignion_NN02-224_12.0x3.0mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "cc7ebdc7-4747-4894-9878-473f0f780f34")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Ignion_NN02-224_12.0x3.0mm"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "cb3c586d-1c3b-4705-982c-0522de2d4794")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5bef0fa5-9e00-462e-bf8b-9656a6c0c03d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d734122e-4f76-4c5a-bda6-d70ef76dd617")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Field0" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "3bb363af-07b7-495e-be31-a38a079cb929")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.6 -1.62)
+		(end 3.6 -1.62)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "22899258-df2a-4545-9093-1d0b70fa1315")
+	)
+	(fp_line
+		(start -3.6 1.62)
+		(end 3.6 1.62)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d3f8dba8-3a2f-42cc-aa07-727ca980c420")
+	)
+	(fp_rect
+		(start -6.35 -1.85)
+		(end 6.35 1.85)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "589d342e-de6a-4145-bbe5-fdbcc5830d8f")
+	)
+	(fp_rect
+		(start -6 -1.5)
+		(end 6 1.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "69a5e5e3-f42a-4c0e-a73a-6c13a6fb79cf")
+	)
+	(pad "1" smd rect
+		(at -5 0)
+		(size 2.2 3.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d5243011-dca7-49b0-85fd-1f5a8b920f86")
+	)
+	(pad "2" smd rect
+		(at 5 0)
+		(size 2.2 3.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "09738bcd-d374-4617-9b2c-b2880f384c5c")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Lib/3d/Ignion_NN02-224.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

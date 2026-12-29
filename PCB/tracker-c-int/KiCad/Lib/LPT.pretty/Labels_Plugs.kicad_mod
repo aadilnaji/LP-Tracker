@@ -1,0 +1,81 @@
+(footprint "Labels_Plugs"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "SILK2"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a7460cf1-7b5a-474d-a721-6fefec2fe4e8")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "LABELS"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "577d9b89-f021-44f1-95c3-dbc63dd8ab51")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c752f205-d1f0-4de8-b412-725c33a623a0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3c5f1903-87c8-4ac1-bf30-6c8c3f3ce888")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "12V IN"
+		(at -16.05 3.25 0)
+		(unlocked yes)
+		(layer "F.SilkS" knockout)
+		(uuid "26ac2e8d-3734-49e7-b754-17902bc46e19")
+		(effects
+			(font
+				(size 1.2 1.1)
+				(thickness 0.2)
+			)
+		)
+	)
+	(fp_text user "BATTERY"
+		(at -4.95 3.25 0)
+		(unlocked yes)
+		(layer "F.SilkS" knockout)
+		(uuid "012748ef-af55-4243-96a1-62368faf7c81")
+		(effects
+			(font
+				(size 1.2 1.1)
+				(thickness 0.2)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

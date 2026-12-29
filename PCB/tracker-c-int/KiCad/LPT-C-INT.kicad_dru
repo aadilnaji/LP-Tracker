@@ -1,0 +1,6 @@
+(version 1)
+
+(rule "gnss_antenna_edge"
+	(condition "A.memberOfFootprint('AE2')")
+	(constraint edge_clearance (min 0.2mm))
+)

@@ -1,0 +1,171 @@
+(footprint "Molex_Pico-Lock_503763-0291_1x02_P1.00mm_Horizontal"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Molex 503763-0291 Pico-Lock 1.0 2-way right angle, plug enters from +Y")
+	(property "Reference" "REF**"
+		(at 0 -3.05 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c1fa1016-40a8-4205-901e-f67602d5a01e")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Molex_Pico-Lock_503763-0291_1x02_P1.00mm_Horizontal"
+		(at 0 4.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4007d8f7-65b6-450d-b8fa-ca055cda4b44")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8bcc76e0-a367-4c9e-93f6-6445ffa0af5e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "84e1f0fc-4e12-4269-8f74-c1dd02ab71c8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Field0" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "14338311-186a-4c05-a141-0e51f929fd9d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.9 -1.8)
+		(end -1.1 -1.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "72d5349a-4fb5-445b-8b71-e85cfc73264b")
+	)
+	(fp_line
+		(start 1.1 -1.8)
+		(end 2.9 -1.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "29359225-0122-4679-99c2-19a1e7d85994")
+	)
+	(fp_circle
+		(center -1.05 -2.05)
+		(end -0.95 -2.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "d99eb413-2940-4c66-8441-e58051327d6d")
+	)
+	(fp_rect
+		(start -3.75 -2.25)
+		(end 3.75 3.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c2ac1481-8fb3-4b52-afee-72e1a656ce67")
+	)
+	(fp_rect
+		(start -2.9 -1.505)
+		(end 2.9 3.345)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e4499d30-7991-4536-b248-5c016fb68929")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "56d349c5-5bf5-4515-8a2e-f6051ffc6a0a")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.5 -1.495)
+		(size 0.55 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "bdad5823-6b38-47ca-a663-bd310dc98456")
+	)
+	(pad "2" smd roundrect
+		(at 0.5 -1.495)
+		(size 0.55 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "2a854a34-5575-4f74-8890-4c0d792acc0d")
+	)
+	(pad "MP" smd roundrect
+		(at -2.875 1.495)
+		(size 1.26 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "b2aaaf45-1bd5-418b-8973-a10cd183ac1d")
+	)
+	(pad "MP" smd roundrect
+		(at 2.875 1.495)
+		(size 1.26 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "7a523fe4-1afb-47ef-84b3-2db16c4015e2")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Lib/3d/PicoLock_503763-02.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
