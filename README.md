@@ -33,6 +33,22 @@ Copper layers are seen from the top.
 | Power and ground<br>![Power layer](gallery/tracker-c-int/layers/layer-3-power.png) | Bottom<br>![Bottom copper](gallery/tracker-c-int/layers/layer-4-bottom.png) |
 | Top silkscreen<br>![Top silkscreen](gallery/tracker-c-int/layers/silkscreen-top.png) | Bottom silkscreen, seen from below<br>![Bottom silkscreen](gallery/tracker-c-int/layers/silkscreen-bottom.png) |
 
+## Fabrication
+
+| | |
+|---|---|
+| Size | 79 × 21 mm |
+| Layers / thickness | 4 / 0.8 mm |
+| Material | FR-4 |
+| Stackup | JLC04081H-7628 |
+| Copper | 1 oz outer, 0.5 oz inner |
+| Finish | ENIG |
+| Solder mask / silkscreen | Green / white |
+| Min track / clearance | 0.15 / 0.15 mm |
+| Min via | 0.45 mm pad, 0.25 mm drill, through-hole only, tented |
+| Impedance control | Yes: 50 Ω on the top layer, 0.30 mm track, 0.20 mm gap, ground on layer 2 |
+| Assembly | Top side only |
+
 ## Files
 
 | Folder | Contents |
