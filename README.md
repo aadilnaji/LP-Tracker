@@ -2,7 +2,7 @@
 
 Compact, low-power LTE and GNSS vehicle tracker for motorcycles and cars, based on the Nordic nRF9151.
 
-![LP-Tracker C-INT](gallery/tracker-c-int/hero.png)
+![LP-Tracker C-INT](gallery/tracker-c-int/open.png)
 
 ## C-INT
 
@@ -17,7 +17,7 @@ Internal antennas and a rechargeable pouch cell.
 | Board | 79 x 21 mm, 4 layers |
 | Case | 91.8 x 28 x 17.4 mm |
 
-**Status:** Rev A, not built or tested yet.
+**Status:** Rev A
 
 ![Board](gallery/tracker-c-int/top.png)
 
