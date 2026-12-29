@@ -19,7 +19,7 @@ Internal antennas and a rechargeable pouch cell.
 
 **Status:** Rev A
 
-![Board](gallery/tracker-c-int/top.png)
+![Board](gallery/tracker-c-int/open.png)
 
 ![Exploded view](gallery/tracker-c-int/exploded-labelled.png)
 
